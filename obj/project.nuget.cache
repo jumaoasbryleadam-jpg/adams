@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "azMvbTHxlDI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ACER\\OneDrive\\Documents\\PORTFOLIO\\AdamAPI\\AdamAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ACER\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.4\\microsoft.aspnetcore.app.internal.assets.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,68 @@
+*[b-45y8pnvwdp] {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container para maayong spacing */
+.resume-container[b-45y8pnvwdp] {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #0e0e16;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+}
+
+/* Profile Photo - Sakto ang gidak-on para sa resume */
+.profile-img[b-45y8pnvwdp] {
+    width: 130px;          /* Standard resume photo size */
+    height: 130px;         /* Square gyud */
+    object-fit: cover;     /* Dili ma-distort */
+    display: block;
+    margin: 0 auto 1.5rem auto; /* I-center ug idugang space sa ubos */
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;    /* Gamay ra ka round para professional */
+    box-shadow: 0 1px 3px rgba(86, 48, 48, 0.15);
+}
+
+/* Text Styling */
+h1[b-45y8pnvwdp] {
+    text-align: center;
+    font-size: 1.9rem;
+    color: #eef3f4;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #00b894;
+}
+
+h2[b-45y8pnvwdp] {
+    font-size: 1.4rem;
+    color: #e2eaec;
+    margin: 1.5rem 0 0.8rem 0;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid #eee;
+}
+
+h3[b-45y8pnvwdp] {
+    font-size: 1.1rem;
+    color: #e3e7eb;
+    margin: 0.8rem 0 0.3rem 0;
+}
+
+p[b-45y8pnvwdp], li[b-45y8pnvwdp] {
+    font-size: 1rem;
+    color: #f3e9e9;
+    line-height: 1.6;
+}
+
+ul[b-45y8pnvwdp] {
+    list-style-position: inside;
+    margin-left: 0.5rem;
+}
+
+/* Space between sections */
+p:not(:last-child)[b-45y8pnvwdp], ul:not(:last-child)[b-45y8pnvwdp] {
+    margin-bottom: 0.5rem;
+}
